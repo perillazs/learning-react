@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS 核心概念综合示例</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. 导航栏 (演示: position: fixed / Flexbox) -->
+    <nav class="navbar">
+        <div class="logo">MyWebsite</div>
+        <div class="nav-links">
+            <a href="#">首页</a>
+            <a href="#">服务</a>
+            <a href="#">关于</a>
+        </div>
+    </nav>
+
+    <!-- 页面主要内容容器 -->
+    <div class="container">
+        
+        <!-- 2. 公告栏 (演示: 盒模型 / overflow) -->
+        <div class="announcement-box">
+            <h3>📢 重要公告（长文本测试溢出滚动）</h3>
+            <div class="scroll-content">
+                <p>这是一条非常长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长的公告内容。</p>
+                <p>为了演示 overflow: auto 的效果，当文本高度超过了父级设定的 80px 时，右侧会自动出现垂直滚动条，而不会破坏原本的盒子美观。</p>
+            </div>
+        </div>
+
+        <!-- 3. 卡片布局 (演示: Grid) -->
+        <main class="card-grid">
+            <div class="card">
+                <h4>项目 A</h4>
+                <p>网格布局自动将空间等分。</p>
+            </div>
+            <div class="card">
+                <h4>项目 B</h4>
+                <p>调整屏幕宽度时，网格会自适应。</p>
+            </div>
+            <div class="card">
+                <h4>项目 C</h4>
+                <p>结合了盒模型的 padding 和 border。</p>
+            </div>
+            <div class="card">
+                <h4>项目 D</h4>
+                <p>网格布局自动将空间等分。</p>
+            </div>
+            <div class="card">
+                <h4>项目 E</h4>
+                <p>调整屏幕宽度时，网格会自适应。</p>
+            </div>
+            <div class="card">
+                <h4>项目 F</h4>
+                <p>结合了盒模型的 padding 和 border。</p>
+            </div>
+            <div class="card">
+                <h4>项目 G</h4>
+                <p>结合了盒模型的 padding 和 border。</p>
+            </div>
+        </main>
+        
+    </div>
+
+    <!-- 4. 悬浮聊天按钮 (演示: position: fixed) -->
+    <div class="chat-badge">💬 在线客服</div>
+
+</body>
+</html>
